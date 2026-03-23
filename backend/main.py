@@ -1,7 +1,7 @@
 from fastapi import FastAPI, WebSocket
-from database import engine, SessionLocal
-from models import Base, Response
-from ai import generate_insight
+from backend.database import engine, SessionLocal
+from backend.models import Base, Response
+from backend.ai import generate_insight
 Base.metadata.create_all(bind=engine)
 
 app = FastAPI()

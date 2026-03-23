@@ -1,5 +1,5 @@
 export const submitResponse = async (session, user, signal) => {
-  await fetch("http://localhost:8000/submit", {
+  await fetch("https://edwisely-g4y0.onrender.com/submit", {
     method: "POST",
     headers: {"Content-Type": "application/json"},
     body: JSON.stringify({

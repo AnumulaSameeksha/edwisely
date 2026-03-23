@@ -1,5 +1,5 @@
 export const connectSocket = (sessionCode, onMessage) => {
-  const ws = new WebSocket(`ws://127.0.0.1:8000/ws/${sessionCode}`);
+  const ws = new WebSocket(`wss://edwisely-g4y0.onrender.com/ws/${sessionCode}`);
 
   ws.onopen = () => {
     console.log("✅ WS Connected");
